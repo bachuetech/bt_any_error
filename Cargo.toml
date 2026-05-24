@@ -2,5 +2,13 @@
 name = "bt_any_error"
 version = "0.1.0"
 edition = "2024"
+authors = ["calvarez <calvarez@bachuetech.biz>"]
+description = "An easy-to-use, lightweight, zero-dependency generic Error that can be passed to another thread."
+keywords = ["error"]
+categories = ["development-tools"]
+repository = "https://github.com/bachuetech/bt_any_error.git"
+readme = "README.md"
+homepage = "https://github.com/bachuetech/bt_any_error"
+license = "GPL-3.0-only"
 
 [dependencies]
