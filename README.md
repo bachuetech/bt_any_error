@@ -14,6 +14,8 @@ use bt_any_error::any_error::{AnyErr, IntoAnyError};
 ## Version History
 * 0.1.0
     * Initial Release
+* 0.1.1
+    * Added type AnyRes<T> = Result<T, AnyErr>
 
 ## License
 GPL-3.0-only

@@ -4,6 +4,9 @@ use std::fmt;
 /// Unified error type used across the project.
 pub type AnyErr = Box<dyn Error + Send + Sync + 'static>;
 
+/// Unified Result type used across the project.
+pub type AnyRes<T> = Result<T, AnyErr>;
+
 /// A generic, thread-safe error wrapper that preserves the original error's message.
 pub struct StringError(String);
 
